@@ -4,9 +4,9 @@ A functional Cal.com-style scheduling application built for the Scaler SDE Inter
 Fullstack Assignment. Create event types, set availability, share a public booking
 link, and manage bookings from a single dashboard.
 
-> **Live demo:** add your deploy URL here once you ship.
+> **Live demo:** https://cal-clone-5a9d.onrender.com
 >
-> **Repo:** add your GitHub URL here.
+> **Repo:** https://github.com/Piyush-goyal13/Cal_Clone.git
 
 ---
 
